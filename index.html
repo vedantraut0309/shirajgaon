@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ग्रामपंचायत संकेतस्थळ</title>
+
+    <!-- Google Font for Marathi -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <nav class="navbar">
+        <div class="logo">ग्रामपंचायत शिरजगाव</div>
+        <ul class="nav-links">
+          <li><a href="#home">मुख्यपृष्ठ</a></li>
+          <li><a href="about.html">आमच्याबद्दल</a></li>
+          <li><a href="services.html">सेवा</a></li>
+          <li><a href="schemes.html">सरकारी योजना</a></li>
+          <li><a href="contact.html">संपर्क</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <!-- Latest Updates Ticker -->
+    <div class="news-ticker">
+      <marquee>
+        <!-- 🔔 ग्रामसभेची बैठक दिनांक २५ जून रोजी होणार आहे | 🔔 नवीन पाणी
+        कनेक्शनसाठी अर्ज सुरू | 🔔 स्वच्छता अभियान यशस्वी -->
+      </marquee>
+    </div>
+
+    <!-- New Carousel Section -->
+    <div class="carousel-container">
+      <div class="mySlides">
+        <img
+          src="./images/swachhata abhiyan.jpeg"
+          alt="Swachhata Abhiyan"
+          style="width: 100%"
+        />
+        <div class="text-block">
+          <h2>स्वच्छता अभियान</h2>
+          <p>
+            लोकांच्या प्रतिसादामुळे स्वच्छ भारत अभियानला जनचळवळीचे स्वरुप
+            प्राप्त झाले आहे. लोकांनी उत्स्फूर्त सक्रीय सहभाग नोंदवत स्वच्छ व
+            निटनेटक्या भारताची शपथ घेतली.
+          </p>
+        </div>
+      </div>
+
+      <div class="mySlides">
+        <img
+          src="./images/lasikaran .jpeg"
+          alt="Lasikaran  Campaign"
+          style="width: 100%"
+        />
+        <div class="text-block">
+          <h2>लसीकरण</h2>
+          <p>ही एक अशी प्रक्रिया आहे जी शरीराची रोगप्रतिकारशक्ती वाढवते.</p>
+        </div>
+      </div>
+
+      <div class="mySlides">
+        <img
+          src="./images/cmpanchyatraj yojna.jpeg
+        "
+          style="width: 100%"
+        />
+        <div class="text-block">
+          <h2>मुख्यमंत्री समृद्ध पंचायत राज अभियान</h2>
+          <p>
+            राज्य शासनाच्या ग्रामविकास विभागाने “मुख्यमंत्री समृद्ध पंचायतराज
+            अभियान” या महत्वाकांक्षी अभियानाच्या अंमलबजावणीचा निर्णय घेतला आहे.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Home Section -->
+    <section
+      id="home"
+      class="hero"
+      style="background-color: #f4f7f6; padding: 60px 20px"
+    >
+      <div style="max-width: 900px; margin: 0 auto; text-align: center">
+        <div class="hero-text" style="margin-bottom: 50px">
+          <div style="font-size: 60px; margin-bottom: 15px">🙏</div>
+          <h1
+            style="
+              color: #1b5e20;
+              font-size: 2.5rem;
+              margin-bottom: 15px;
+              text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+            "
+          >
+            आपल्या ग्रामपंचायतीमध्ये आपले स्वागत आहे
+          </h1>
+          <div
+            style="
+              height: 3px;
+              width: 100px;
+              background: #ff9800;
+              margin: 0 auto 20px;
+            "
+          ></div>
+          <p style="font-size: 1.3rem; color: #555; font-weight: 600">
+            "स्वच्छ, समृद्ध आणि डिजिटल गावाकडे वाटचाल"
+          </p>
+        </div>
+
+        <div
+          class="vision"
+          style="
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+          "
+        >
+          <div
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 5px;
+              background: linear-gradient(90deg, #1b5e20, #ff9800);
+            "
+          ></div>
+          <div style="font-size: 50px; margin-bottom: 20px">🎯</div>
+          <h2 style="color: #1b5e20; font-size: 2rem; margin-bottom: 20px">
+            आमची दृष्टी (Our Vision)
+          </h2>
+          <p
+            style="
+              font-size: 1.2rem;
+              line-height: 1.8;
+              color: #444;
+              max-width: 700px;
+              margin: 0 auto;
+            "
+          >
+            पारदर्शक प्रशासन, नागरिकाभिमुख सेवा आणि सर्वांगीण विकास हेच आमचे
+            ध्येय आहे.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Important Services Section -->
+    <section
+      id="important-services"
+      class="section"
+      style="padding: 40px 20px; background-color: #fff"
+    >
+      <h2 style="text-align: center; margin-bottom: 30px; color: #333">
+        महत्वाच्या सेवा
+      </h2>
+      <div
+        style="
+          display: flex;
+          justify-content: center;
+          gap: 30px;
+          flex-wrap: wrap;
+        "
+      >
+        <div
+          class="service-box"
+          style="
+            text-align: center;
+            max-width: 300px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            background: #fdfdfd;
+          "
+        >
+          <div style="font-size: 48px; margin-bottom: 15px">📄</div>
+          <h3>दाखले वितरण</h3>
+          <p>
+            जन्म, मृत्यू, विवाह आणि इतर आवश्यक दाखले वेळेत उपलब्ध करून देणे.
+          </p>
+        </div>
+        <div
+          class="service-box"
+          style="
+            text-align: center;
+            max-width: 300px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            background: #fdfdfd;
+          "
+        >
+          <div style="font-size: 48px; margin-bottom: 15px">💧</div>
+          <h3>पाणी पुरवठा</h3>
+          <p>गावात स्वच्छ आणि नियमित पाणी पुरवठा सुनिश्चित करणे.</p>
+        </div>
+        <div
+          class="service-box"
+          style="
+            text-align: center;
+            max-width: 300px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            background: #fdfdfd;
+          "
+        >
+          <div style="font-size: 48px; margin-bottom: 15px">🏠</div>
+          <h3>घरपट्टी व कर</h3>
+          <p>घरपट्टी आणि पाणीपट्टी भरणा करण्याची सुलभ सुविधा.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section light">
+      <h2>छायाचित्र दालन (Gallery)</h2>
+      <p style="text-align: center; margin-bottom: 20px">
+        गावातील विविध उपक्रम आणि विकास कामांची झलक
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="./images/swa.jpeg" alt="स्वच्छता अभियान" />
+          <p>स्वच्छता अभियान</p>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="./images/cmpanchyatraj yojna.jpeg"
+            alt="मुख्यमंत्री समृद्ध पंचायत राज अभियान"
+          />
+          <p>मुख्यमंत्री समृद्ध पंचायत राज अभियान</p>
+        </div>
+        <div class="gallery-item">
+          <img src="./images/lasikaran .jpeg" alt="लसीकरण" />
+          <p>लसीकरण</p>
+        </div>
+        <div class="gallery-item">
+          <img src="./images/VHND sabha.jpeg" alt="VHND सभा" />
+          <p>VHND सभा</p>
+        </div>
+        <!-- <div class="gallery-item">
+          <img
+            src="https://via.placeholder.com/300x200?text=School"
+            alt="शाळा उपक्रम"
+          />
+          <p>शाळा उपक्रम</p>
+        </div> -->
+        <div class="gallery-item">
+          <img src="./images/swachhata abhiyan.jpeg" alt=" स्वच्छता अभियान" />
+          <p>स्वच्छता अभियान</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-address">
+          <h3>आमच्याशी संपर्क साधा</h3>
+          <p>ग्रामपंचायत कार्यालय शिरजगाव,<br />ता. मोर्शी, जि. अमरावती .</p>
+          <p>📞 : ९८७६xxxxxx</p>
+          <p>📧 ईमेल: grampanchayat@example.com</p>
+        </div>
+        <div class="footer-links">
+          <h3>जलद दुवे</h3>
+          <ul>
+            <li><a href="#home">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="services.html">सेवा</a></li>
+            <li><a href="schemes.html">सरकारी योजना</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h3>कार्यालयीन वेळ</h3>
+          <p>सोमवार ते शनिवार: स. ९:०० ते सा. ६:३०</p>
+          <p>रविवार: सुट्टी</p>
+          <p>(सरकारी सुट्ट्या वगळता)</p>
+        </div>
+      </div>
+      <p style="text-align: center">© २०२५ ग्रामपंचायत | सर्व हक्क राखीव</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>सरकारी योजना - ग्रामपंचायत</title>
+
+    <!-- Google Font for Marathi -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <nav class="navbar">
+        <div class="logo">ग्रामपंचायत शिरजगाव</div>
+        <ul class="nav-links">
+          <li><a href="index.html">मुख्यपृष्ठ</a></li>
+          <li><a href="about.html">आमच्याबद्दल</a></li>
+          <li><a href="services.html">सेवा</a></li>
+          <li><a href="schemes.html" class="active">सरकारी योजना</a></li>
+          <li><a href="contact.html">संपर्क</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>सरकारी योजना</h1>
+        <p>शेतकरी आणि नागरिकांच्या कल्याणासाठी विविध शासकीय योजनांची माहिती</p>
+      </div>
+    </section>
+
+    <div class="scheme-section">
+      <!-- 1. Farmer Schemes (Priority) -->
+      <h2 class="scheme-category-title">शेतकरी विशेष योजना (Farmer Schemes)</h2>
+      <div class="schemes-grid">
+        <div class="scheme-card farmer-card">
+          <span class="tag tag-farmer">शेतकरी</span>
+          <h3>प्रधानमंत्री किसान सन्मान निधी</h3>
+          <p>
+            शेतकऱ्यांना वर्षाला ६,००० रुपये आर्थिक मदत (तीन हप्त्यांमध्ये) दिली
+            जाते.
+          </p>
+        </div>
+        <div class="scheme-card farmer-card">
+          <span class="tag tag-farmer">शेतकरी</span>
+          <h3>नमो शेतकरी महासन्मान निधी</h3>
+          <p>
+            राज्य सरकारकडून पीएम किसान योजनेच्या जोडीला अतिरिक्त ६,००० रुपये
+            वार्षिक मदत.
+          </p>
+        </div>
+        <div class="scheme-card farmer-card">
+          <span class="tag tag-farmer">शेतकरी</span>
+          <h3>महात्मा जोतिराव फुले कर्जमुक्ती योजना</h3>
+          <p>
+            थकीत कर्ज असलेल्या शेतकऱ्यांना कर्जमाफीचा लाभ मिळवून देण्यासाठी ही
+            योजना आहे.
+          </p>
+        </div>
+        <div class="scheme-card farmer-card">
+          <span class="tag tag-farmer">शेतकरी</span>
+          <h3>मागेल त्याला शेततळे</h3>
+          <p>
+            शेतीला शाश्वत पाणीपुरवठा करण्यासाठी शेततळे खोदण्यासाठी अनुदान दिले
+            जाते.
+          </p>
+        </div>
+      </div>
+
+      <!-- 2. Central & State Schemes Mixed -->
+      <h2 class="scheme-category-title">इतर महत्त्वाच्या योजना</h2>
+      <div class="schemes-grid">
+        <div class="scheme-card central-card">
+          <span class="tag tag-central">केंद्र सरकार</span>
+          <h3>प्रधानमंत्री आवास योजना (घरकुल)</h3>
+          <p>
+            कच्चे घर असलेल्या किंवा बेघर कुटुंबांना पक्के घर बांधण्यासाठी आर्थिक
+            अनुदान.
+          </p>
+        </div>
+        <div class="scheme-card state-card">
+          <span class="tag tag-state">राज्य सरकार</span>
+          <h3>मुख्यमंत्री माझी लाडकी बहीण योजना</h3>
+          <p>पात्र महिलांना दरमहा १,५०० रुपये आर्थिक मदत दिली जाते.</p>
+        </div>
+        <div class="scheme-card central-card">
+          <span class="tag tag-central">केंद्र सरकार</span>
+          <h3>आयुष्यमान भारत योजना</h3>
+          <p>कुटुंबाला वर्षाला ५ लाख रुपयांपर्यंत मोफत आरोग्य विमा संरक्षण.</p>
+        </div>
+        <div class="scheme-card central-card">
+          <span class="tag tag-central">केंद्र सरकार</span>
+          <h3>प्रधानमंत्री उज्ज्वला योजना</h3>
+          <p>दारिद्र्य रेषेखालील कुटुंबांना मोफत गॅस कनेक्शन दिले जाते.</p>
+        </div>
+        <div class="scheme-card state-card">
+          <span class="tag tag-state">राज्य सरकार</span>
+          <h3>संजय गांधी निराधार योजना</h3>
+          <p>
+            वृद्ध, अपंग आणि निराधार व्यक्तींना दरमहा पेन्शन स्वरूपात आर्थिक मदत.
+          </p>
+        </div>
+        <div class="scheme-card state-card">
+          <span class="tag tag-state">राज्य सरकार</span>
+          <h3>लेक लाडकी योजना</h3>
+          <p>
+            मुलींच्या जन्मापासून ते शिक्षणापर्यंत विविध टप्प्यांवर आर्थिक मदत.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-address">
+          <h3>आमच्याशी संपर्क साधा</h3>
+          <p>ग्रामपंचायत कार्यालय शिरजगाव,<br />ता. मोर्शी, जि. अमरावती .</p>
+          <p>📞 : ९८७६xxxxxx</p>
+          <p>📧 ईमेल: grampanchayat@example.com</p>
+        </div>
+        <div class="footer-links">
+          <h3>जलद दुवे</h3>
+          <ul>
+            <li><a href="index.html">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="services.html">सेवा</a></li>
+            <li><a href="schemes.html">सरकारी योजना</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h3>कार्यालयीन वेळ</h3>
+          <p>सोमवार ते शनिवार: स. ९:०० ते सा. ६:३०</p>
+          <p>रविवार: सुट्टी</p>
+          <p>(सरकारी सुट्ट्या वगळता)</p>
+        </div>
+      </div>
+      <p style="text-align: center">© २०२५ ग्रामपंचायत | सर्व हक्क राखीव</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

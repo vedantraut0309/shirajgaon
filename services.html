@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>सेवा - ग्रामपंचायत</title>
+
+    <!-- Google Font for Marathi -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <nav class="navbar">
+        <div class="logo">ग्रामपंचायत शिरजगाव</div>
+        <ul class="nav-links">
+          <li><a href="index.html">मुख्यपृष्ठ</a></li>
+          <li><a href="about.html">आमच्याबद्दल</a></li>
+          <li><a href="services.html" class="active">सेवा</a></li>
+          <li><a href="schemes.html">सरकारी योजना</a></li>
+          <li><a href="contact.html">संपर्क</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>नागरिक सेवा</h1>
+        <p>ग्रामपंचायतीमार्फत पुरवल्या जाणाऱ्या विविध सेवा आणि दाखले</p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section">
+      <div class="schemes-grid">
+        <!-- Reusing grid layout -->
+
+        <div class="service-card">
+          <div class="icon">📜</div>
+          <h3>जन्म-मृत्यू व विवाह नोंदणी</h3>
+          <p>
+            जन्म, मृत्यू आणि विवाह नोंदणी प्रमाणपत्र मिळवण्यासाठी अर्ज स्वीकारणे
+            व दाखले देणे.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🏠</div>
+          <h3>कर भरणा (Tax Collection)</h3>
+          <p>घरपट्टी आणि पाणीपट्टी कराचा भरणा स्वीकारणे आणि पावती देणे.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🚰</div>
+          <h3>नवीन नळ जोडणी</h3>
+          <p>नवीन घरगुती नळ कनेक्शनसाठी अर्ज आणि मंजुरी प्रक्रिया.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🏗️</div>
+          <h3>बांधकाम परवानगी</h3>
+          <p>
+            नवीन घर किंवा इमारत बांधकामासाठी 'ना हरकत प्रमाणपत्र' (NOC) आणि
+            परवानगी.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">📄</div>
+          <h3>विविध दाखले</h3>
+          <p>
+            रहिवासी दाखला, चारित्र्याचा दाखला, निराधार असल्याचा दाखला इत्यादी.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🚽</div>
+          <h3>स्वच्छता व आरोग्य</h3>
+          <p>गावातील गटार सफाई, कचरा व्यवस्थापन आणि डास प्रतिबंधक फवारणी.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">💡</div>
+          <h3>दिवाबत्ती व्यवस्था</h3>
+          <p>रस्त्यांवरील पथदिव्यांची देखभाल आणि दुरुस्ती करणे.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">📝</div>
+          <h3>तक्रार निवारण</h3>
+          <p>
+            पाणी, रस्ते किंवा इतर समस्यांबाबत नागरिकांच्या तक्रारींचे निवारण
+            करणे.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Required Documents Info -->
+    <section class="section light" style="text-align: center">
+      <h2>महत्वाची सूचना</h2>
+      <p>
+        कोणताही दाखला मिळवण्यासाठी कृपया आपल्या आधार कार्ड आणि रेशन कार्डची
+        झेरॉक्स सोबत ठेवा.
+      </p>
+      <br />
+      <a
+        href="contact.html"
+        style="
+          background: #1b5e20;
+          color: white;
+          padding: 10px 20px;
+          text-decoration: none;
+          border-radius: 5px;
+        "
+        >संपर्क करा</a
+      >
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-address">
+          <h3>आमच्याशी संपर्क साधा</h3>
+          <p>ग्रामपंचायत कार्यालय शिरजगाव,<br />ता. मोर्शी, जि. अमरावती .</p>
+          <p>📞 : ९८७६xxxxxx</p>
+          <p>📧 ईमेल: grampanchayat@example.com</p>
+        </div>
+        <div class="footer-links">
+          <h3>जलद दुवे</h3>
+          <ul>
+            <li><a href="index.html">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="services.html">सेवा</a></li>
+            <li><a href="schemes.html">सरकारी योजना</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h3>कार्यालयीन वेळ</h3>
+          <p>सोमवार ते शनिवार: स. ९:०० ते सा. ६:३०</p>
+          <p>रविवार: सुट्टी</p>
+          <p>(सरकारी सुट्ट्या वगळता)</p>
+        </div>
+      </div>
+      <p style="text-align: center">© २०२५ ग्रामपंचायत | सर्व हक्क राखीव</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>संपर्क - ग्रामपंचायत</title>
+
+    <!-- Google Font for Marathi -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <nav class="navbar">
+        <div class="logo">ग्रामपंचायत शिरजगाव</div>
+        <ul class="nav-links">
+          <li><a href="index.html">मुख्यपृष्ठ</a></li>
+          <li><a href="about.html">आमच्याबद्दल</a></li>
+          <li><a href="services.html">सेवा</a></li>
+          <li><a href="schemes.html">सरकारी योजना</a></li>
+          <li><a href="contact.html" class="active">संपर्क</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>संपर्क साधा</h1>
+        <p>आपल्या समस्या आणि सूचनांसाठी ग्रामपंचायत प्रशासनाशी संपर्क साधा</p>
+      </div>
+    </section>
+
+    <!-- Officials Contact Section -->
+    <section class="section">
+      <h2>महत्त्वाचे संपर्क (Important Contacts)</h2>
+      <div class="cards">
+        <div class="card contact-card">
+          <h3>सरपंच</h3>
+          <p class="name">सौ. जिजाताई रविंद्र खडसे</p>
+          <p class="phone">📞 ९८७६५४३२१०</p>
+          <a href="tel:9876543210" class="call-btn">कॉल करा</a>
+        </div>
+
+        <div class="card contact-card">
+          <h3>उपसरपंच</h3>
+          <p class="name">सौ. राजश्रीताई प्रविण कावळे</p>
+          <p class="phone">📞 ९८७६५४३२११</p>
+          <a href="tel:9876543211" class="call-btn">कॉल करा</a>
+        </div>
+
+        <div class="card contact-card">
+          <h3>ग्रामविकास अधिकारी</h3>
+          <p class="name">श्री.गजानन निकम</p>
+          <p class="phone">📞 ९८७६५४३२१२</p>
+          <a href="tel:9876543212" class="call-btn">कॉल करा</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map and Form Section -->
+    <section class="section light">
+      <h2>आमचा पत्ता आणि नकाशा</h2>
+
+      <div class="map-section-container">
+        <!-- Google Map Embed -->
+        <div class="google-map">
+          <!-- शिराजगाव, महाराष्ट्र साठी गुगल मॅप -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.8756789!2d77.5!3d21.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDAwJzAwLjAiTiA3N8KwMzAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1625000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-address">
+          <h3>आमच्याशी संपर्क साधा</h3>
+          <p>ग्रामपंचायत कार्यालय शिरजगाव,<br />ता. मोर्शी, जि. अमरावती .</p>
+          <p>📞 : ९८७६xxxxxx</p>
+          <p>📧 ईमेल: grampanchayat@example.com</p>
+        </div>
+        <div class="footer-links">
+          <h3>जलद दुवे</h3>
+          <ul>
+            <li><a href="index.html">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="services.html">सेवा</a></li>
+            <li><a href="schemes.html">सरकारी योजना</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h3>कार्यालयीन वेळ</h3>
+          <p>सोमवार ते शनिवार: स. ९:०० ते सा. ६:३०</p>
+          <p>रविवार: सुट्टी</p>
+          <p>(सरकारी सुट्ट्या वगळता)</p>
+        </div>
+      </div>
+      <p style="text-align: center">© २०२५ ग्रामपंचायत | सर्व हक्क राखीव</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

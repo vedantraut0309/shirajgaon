@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>आमच्याबद्दल - ग्रामपंचायत</title>
+
+    <!-- Google Font for Marathi -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <nav class="navbar">
+        <div class="logo">ग्रामपंचायत शिरजगाव</div>
+        <ul class="nav-links">
+          <li><a href="index.html">मुख्यपृष्ठ</a></li>
+          <li><a href="about.html">आमच्याबद्दल</a></li>
+          <li><a href="services.html">सेवा</a></li>
+          <li><a href="schemes.html">सरकारी योजना</a></li>
+          <li><a href="contact.html">संपर्क</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>आमच्याबद्दल - शिरजगाव</h1>
+        <p>
+          शिराजगाव हे एक आदर्श आणि प्रगतिशील गाव आहे. नैसर्गिक सौंदर्य आणि<br />
+          सांस्कृतिक वारसा लाभलेल्या या गावात, ग्रामपंचायत प्रशासनामार्फत
+          रस्ते,<br />
+          पाणी, स्वच्छता आणि शिक्षण यांसारख्या मूलभूत सुविधा पुरवून गावाचा<br />
+          सर्वांगीण विकास साधला जात आहे.
+        </p>
+      </div>
+    </section>
+
+    <!-- Development Works Section -->
+    <section class="section">
+      <h2>गावात झालेली विकास कामे</h2>
+      <div class="works-container">
+        <div class="work-card">
+          <div class="icon">🛣️</div>
+          <h3>सिमेंट रस्ते</h3>
+          <p>
+            गावातील प्रमुख आणि अंतर्गत रस्ते सिमेंट काँक्रीटीकरण करून पक्के
+            करण्यात आले आहेत.
+          </p>
+        </div>
+        <div class="work-card">
+          <div class="icon">🧹</div>
+          <h3>स्वच्छता अभियान</h3>
+          <p>
+            गावात नियमित स्वच्छता मोहीम राबवली जाते. कचरा व्यवस्थापनासाठी
+            घंटागाडीची सोय आहे.
+          </p>
+        </div>
+        <div class="work-card">
+          <div class="icon">🚰</div>
+          <h3>जल जीवन मिशन</h3>
+          <p>
+            'हर घर जल' योजनेअंतर्गत प्रत्येक घराला नळाद्वारे शुद्ध पिण्याचे पाणी
+            पुरवले जाते.
+          </p>
+        </div>
+        <div class="work-card">
+          <div class="icon">💡</div>
+          <h3>पथदिवे (Street Lights)</h3>
+          <p>
+            गावातील सुरक्षिततेसाठी प्रमुख रस्त्यांवर आणि चौकांमध्ये सौर दिवे
+            बसवण्यात आले आहेत.
+          </p>
+        </div>
+        <div class="work-card">
+          <div class="icon">🌳</div>
+          <h3>वृक्षारोपण</h3>
+          <p>
+            पर्यावरण रक्षणासाठी गावात आणि परिसरात मोठ्या प्रमाणावर वृक्षारोपण
+            करण्यात आले आहे.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section light">
+      <h2>ग्रामपंचायत रचना</h2>
+
+      <!-- Padhadhikari -->
+      <div class="team-category">
+        <h3>पदाधिकारी</h3>
+        <div class="cards">
+          <div class="card">
+            <img src="images/sarpanch.jpg" alt="सरपंच" />
+            <h4>सौ. जिजाताई रविंद्र खडसे</h4>
+            <p>सरपंच</p>
+          </div>
+          <div class="card">
+            <img src="images/upsarpanch.jpg" alt="उपसरपंच" />
+            <h4>सौ. राजश्रीताई प्रविण कावळे</h4>
+            <p>उपसरपंच</p>
+          </div>
+          <div class="card">
+            <img src="images/upsarpanch.jpg" alt="ग्रामविकास अधिकारी" />
+            <h4>श्री.गजानन निकम</h4>
+            <p>ग्रामविकास अधिकारी</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sadasya -->
+      <div class="team-category">
+        <h3>ग्रामपंचायत सदस्य</h3>
+        <div class="cards">
+          <div class="card">
+            <h4>सौ. सारिकाताई अरविंद काळमेघ</h4>
+            <p>सदस्य</p>
+          </div>
+          <div class="card">
+            <h4>सौ. सारिकाताई राहुल घुरडे</h4>
+            <p>सदस्य</p>
+          </div>
+          <div class="card">
+            <h4>श्रीमती. ममताताई पंडितराव पाटणकर</h4>
+            <p>सदस्य</p>
+          </div>
+          <div class="card">
+            <h4>श्री. राजूभाऊ चंपतराव</h4>
+            <p>सदस्य</p>
+          </div>
+          <div class="card">
+            <h4>श्री. मनिष रमेशराव निस्ताने</h4>
+            <p>सदस्य</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Karmachari -->
+      <div class="team-category">
+        <h3>कर्मचारी वृंद</h3>
+        <div class="cards">
+          <div class="card">
+            <h4>श्री. अशोक शिंदे</h4>
+            <p>ग्रामसेवक</p>
+          </div>
+          <div class="card">
+            <h4>श्री. विजय चव्हाण</h4>
+            <p>लिपिक</p>
+          </div>
+          <div class="card">
+            <h4>श्री. राजू वाघ</h4>
+            <p>शिपाई</p>
+          </div>
+          <div class="card">
+            <h4>श्री. बबन माने</h4>
+            <p>पाणी पुरवठा</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-address">
+          <h3>आमच्याशी संपर्क साधा</h3>
+          <p>ग्रामपंचायत कार्यालय शिरजगाव,<br />ता. मोर्शी, जि. अमरावती .</p>
+          <p>📞 : ९८७६xxxxxx</p>
+          <p>📧 ईमेल: grampanchayat@example.com</p>
+        </div>
+        <div class="footer-links">
+          <h3>जलद दुवे</h3>
+          <ul>
+            <li><a href="index.html">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="services.html">सेवा</a></li>
+            <li><a href="schemes.html">सरकारी योजना</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h3>कार्यालयीन वेळ</h3>
+          <p>सोमवार ते शनिवार: स. ९:०० ते सा. ६:३०</p>
+          <p>रविवार: सुट्टी</p>
+          <p>(सरकारी सुट्ट्या वगळता)</p>
+        </div>
+      </div>
+      <p style="text-align: center">© २०२५ ग्रामपंचायत | सर्व हक्क राखीव</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
